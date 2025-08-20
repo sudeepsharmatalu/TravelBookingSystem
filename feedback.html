@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Feedback Form</title>
+	<link rel="stylesheet" type="text/css" href="css/reset.css">
+	<link rel="stylesheet" type="text/css" href="feedback.css">
+	<link rel="stylesheet" href="star.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<style>
+.checked {
+  color: orange;
+}
+</style>
+</head>
+<body>
+	<div class="main">
+		<ul>
+			<ul class="list">
+				<li class="logo"><a href="index.html"><img src="images//logo//GlobeTrotterLogo7.png" alt="Logo" style="width:100px;height:100px"></a></li>
+				<div class="search">
+					<form method="POST" action="info.php">
+						<input type="text" name="search_p" placeholder="Search.." size="50">
+
+						<input type="image" name="submit_p" src="search_icon.png" alt="Search image" style="width:22;height:22; margin-left: 145px; margin-top:12px;">
+					</form>
+				</div>
+			</ul>
+			<ul class="list2">
+				<li><a href="index.html">Home</a></li>
+				<li><a id="long" href="destination.html">Destination</a></li>
+				<li><a href="gallery.html">Trips</a></li>
+				<li><a href="signup.html">Sign Up</a></li>
+				<li class="active-menu"><a href="feedback.html">Feedback</a></li>
+			</ul>
+		</ul>
+	</div>
+	<div class="feedback">
+		<h1>Feedback Form</h1>
+		<form name='feedbackForm' method="POST" action="feedback.php">
+			<div class="form-group">
+				<label>Your Name</label>
+				<input type="text" name="name" class="form-control" id="inputText" placeholder="Your Name" required>
+			</div>
+			<div class="form-group">
+				<label>Your Email</label>
+				<input type="email" name="email" class="form-control" id="inputEmail" placeholder="Your Email" required>
+			</div>
+			<div class="form-group text1">
+				<label>Feedback:</label>
+				<textarea class="inputTextarea" name="feedbk" rows="6" class="form-control" ng-model='feedback' placeholder="Please write your Feedback here" required></textarea>
+			</div>
+			
+			
+			<div class="container star">
+		<div class="rating-wrapper">
+			
+			<h2>Star Rating</h2>
+		
+			<span class="fa fa-star checked"></span>
+			<span class="fa fa-star checked"></span>
+			<span class="fa fa-star checked"></span>
+			<span class="fa fa-star checked"></span>
+			<span class="fa fa-star checked"></span>
+						
+			</div>
+
+			<h4 id="rating-value"></h4>
+		</div>
+	
+
+	<script src="star-ratings.js"></script>
+			<div class="sub">
+				<button type="submit" class="btn btn-primary" ng-click="performValidation()" name='submit'>Submit </button>
+			</div>
+		</div>
+		</form>
+	</div>
+
+	<div class="fb-txt">
+		<p>
+
+			We value your opinion with regards to our packages and services. Also, we would like to know how your experiences went in order to improve our services and to show other potential visitors, so that they may be able to enjoy their visits. Thank you for making us a part of your beautiful memories!
+		</p>
+	</div>
+	
+</body>
+</html>
